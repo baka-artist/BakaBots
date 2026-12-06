@@ -536,21 +536,7 @@
       display: block;
       margin-top: 2px;
     }
-.raffle-feature-art {
-  position: relative;
-  overflow: hidden;
-  min-height: 0;
-  height: 420px;
-}
 
-.raffle-feature-image {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: contain;
-  object-position: center;
-  border-radius: inherit;
-}
 
     /* ======================================================
        OPTION CARDS
@@ -1356,4 +1342,31 @@ html[data-theme="dark"] .submit-airdrop { color:#07110f; }
 .handmade-pill,
 .baka-palette {
   visibility: hidden !important;
+}
+
+
+
+/* FIX: Baka Bot plushie raffle image */
+.raffle-feature {
+  align-items: center !important;
+}
+
+.raffle-feature-art {
+  height: 420px !important;
+  min-height: 420px !important;
+  align-self: center !important;
+}
+
+.raffle-feature-image {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  display: block !important;
+}
+@media (max-width: 760px) {
+  .raffle-feature-art {
+    height: 300px !important;
+    min-height: 300px !important;
+  }
 }
