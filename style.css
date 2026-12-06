@@ -1364,9 +1364,45 @@ html[data-theme="dark"] .submit-airdrop { color:#07110f; }
   object-position: center !important;
   display: block !important;
 }
+/* BAKA BOTS — FIX RAFFLE FEATURE IMAGE LAYOUT */
+
+.raffle-feature {
+  grid-template-columns: minmax(220px, .8fr) 1.35fr;
+  align-items: center;
+}
+
+.raffle-feature-art {
+  height: 420px !important;
+  min-height: 0 !important;
+  align-self: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.raffle-feature-image {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center;
+  display: block;
+}
+
+.raffle-feature-art:after {
+  pointer-events: none;
+}
+
+.raffle-feature-copy {
+  align-self: center;
+}
+
 @media (max-width: 760px) {
+  .raffle-feature {
+    grid-template-columns: 1fr;
+  }
+
   .raffle-feature-art {
-    height: 300px !important;
-    min-height: 300px !important;
+    height: 340px !important;
   }
 }
