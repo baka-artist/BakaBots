@@ -536,6 +536,21 @@
       display: block;
       margin-top: 2px;
     }
+.raffle-feature-art {
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+  height: 420px;
+}
+
+.raffle-feature-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  border-radius: inherit;
+}
 
     /* ======================================================
        OPTION CARDS
